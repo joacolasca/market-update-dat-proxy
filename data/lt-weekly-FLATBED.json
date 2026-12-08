@@ -2,10 +2,6 @@
   "equipment": "FLATBED",
   "weeks": [
     {
-      "weekEnding": "2026-10-10",
-      "ratio": 35.49
-    },
-    {
       "weekEnding": "2026-10-17",
       "ratio": 36.54
     },
@@ -32,8 +28,12 @@
     {
       "weekEnding": "2026-11-28",
       "ratio": 33.83
+    },
+    {
+      "weekEnding": "2026-12-05",
+      "ratio": 45.79
     }
   ],
   "source": "DAT Trendlines",
-  "updatedAt": "2026-12-01T02:06:55.778Z"
+  "updatedAt": "2026-12-08T02:01:38.973Z"
 }
