@@ -2,10 +2,6 @@
   "equipment": "VAN",
   "weeks": [
     {
-      "weekEnding": "2026-10-17",
-      "ratio": 9.72
-    },
-    {
       "weekEnding": "2026-10-24",
       "ratio": 9.49
     },
@@ -32,8 +28,12 @@
     {
       "weekEnding": "2026-12-05",
       "ratio": 17.63
+    },
+    {
+      "weekEnding": "2026-12-12",
+      "ratio": 12.06
     }
   ],
   "source": "DAT Trendlines",
-  "updatedAt": "2026-12-08T02:01:38.582Z"
+  "updatedAt": "2026-12-14T14:08:53.755Z"
 }
